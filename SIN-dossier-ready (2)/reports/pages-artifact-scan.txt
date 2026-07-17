@@ -1,0 +1,26 @@
+SIN DOSSIER — PAGES ARTIFACT SECURITY SCAN
+Generated: 2026-07-16T18:04:48.363Z
+Files scanned: 18
+Artifact bytes: 4927563
+Forbidden-token findings: 0
+RESULT: PASSED
+
+MANIFEST (SHA-256)
+01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b         1  .nojekyll
+36e64979c903c47acb5be522534d5aec3392ede0643467233015c353280c282b     16600  app.js
+c83503dc33663275a5bcd9dd60b26bd27693818fa6cc8634f7c226f7c1c926ef       337  assets/icons/favicon.svg
+26e74c9e8418c43f3cd089e0f5556b9fcd8f6d90d2d0d5e9f4a78b64092cd1b0     22324  assets/images/sin-battle-1280.webp
+629a7fb1436acc365f45836a554e8c06462edd6214be5bbab95d1539be9d54c9     35264  assets/images/sin-battle-1672.webp
+5fb1a46ea8aec34eda736d2c039306a5a85e619fdb463ae5bea69eb90667be35      6278  assets/images/sin-battle-640.webp
+f52c917168b7e420ac6f583831ab0cae5f1dbe7d3461d8fb5e14d4e9008c12ec     13572  assets/images/sin-battle-960.webp
+29ffa30561ef8dc068301753c263cd5df4b5e7e1dd69e217b3e71c9b7811af96   2710819  assets/images/sin-battle-original.png
+553523ea9c1180788b462f674aa44d36431e1f0f8ede391447125bf8c2d63995     14976  assets/images/sin-face-1280.webp
+d48ee517f6e66ebc162d0b9c0a116fe36d92405a12eb3fe7bf76db090709897c     22222  assets/images/sin-face-1672.webp
+90673f235bd81588ac97ab367b69146773c7a0dc392532d96f9c623b385572be      5224  assets/images/sin-face-640.webp
+e2f079b61ac75b260e86d88a0542718ad5d8cb48ba87a29aa721ae56841bfc45      9922  assets/images/sin-face-960.webp
+a5143d0a506ae186974430396556acfaf5c28ab6a0111590f6cdaa51e44185f6   1980040  assets/images/sin-face-original.png
+aa4cc5276e9c48b53f3a07ee4552341a6af7425208101aa487e06ab9702f98bb     11954  assets/images/sin-og.webp
+12d31c4fdfa06253918ee90ce745a935440254c19a838bdac12d5b97b3f18547     35388  index.html
+6974fa8c4b67c8ea6d8dc64eb734859d0ea6dd0d91cc6938f80e65b79e1ff9c2      1860  lock.js
+f7be66e726b7925aa3c3e588eea0a06de7e22b4100715fcc128d03907ca86e8a       409  site.webmanifest
+dcd1b8d008b4b03861646d557c0f6912ed9e7e9e5e4ec5e4e390bfe89f6ce9c5     40373  styles.css

@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#0B0B0D">
+    <meta name="color-scheme" content="dark">
+    <meta name="description" content="{{META_DESCRIPTION}}">
+    <meta name="robots" content="index,follow,max-image-preview:large">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; media-src 'none'; connect-src 'self'">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:title" content="{{META_TITLE}}">
+    <meta property="og:description" content="{{META_DESCRIPTION}}">
+    <meta property="og:image" content="{{OG_IMAGE_URL}}">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Sin в закрытой боевой конфигурации на чёрном фоне">
+    <meta name="twitter:card" content="summary_large_image">
+    {{CANONICAL_TAGS}}
+    <title>{{META_TITLE}}</title>
+    <link rel="icon" href="./assets/icons/favicon.svg" type="image/svg+xml">
+    <link rel="manifest" href="./site.webmanifest">
+    <link rel="preload" as="image" href="./assets/images/sin-battle-1280.webp" imagesrcset="./assets/images/sin-battle-640.webp 640w, ./assets/images/sin-battle-960.webp 960w, ./assets/images/sin-battle-1280.webp 1280w, ./assets/images/sin-battle-1672.webp 1672w" imagesizes="(max-width: 767px) 100vw, 64vw" fetchpriority="high">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./app.js" type="module"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+    <header class="site-header" id="site-header">
+      <a class="wordmark" href="#top" aria-label="Sforce Industries — к началу страницы">
+        <span class="wordmark-mark" aria-hidden="true">S</span>
+        <span>
+          <strong>SFORCE</strong>
+          <small>INTERNAL ARCHIVE</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span>МЕНЮ</span>
+        <span class="menu-toggle-lines" aria-hidden="true"><i></i><i></i></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Основная навигация">
+        <a href="#dossier">Досье</a>
+        <a href="#appearance">Внешность</a>
+        <a href="#equipment">Экипировка</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#classified">Биография</a>
+      </nav>
+      <span class="header-status" aria-hidden="true">NODE / ONLINE</span>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-grid container">
+          <div class="hero-copy">
+            <p class="system-kicker"><span></span>{{ARCHIVE_LABEL}}</p>
+            <h1 id="hero-title">{{CALLSIGN}}</h1>
+            <p class="hero-name">{{DISPLAY_NAME}}</p>
+            <ul class="hero-facts" aria-label="Краткие сведения">
+              {{HERO_FACTS}}
+            </ul>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#dossier">Открыть досье</a>
+              <a class="button button-secondary" href="#classified">Запросить биографию</a>
+            </div>
+            <p class="node-status"><span aria-hidden="true"></span>ARCHIVE NODE ONLINE</p>
+          </div>
+
+          <div class="hero-visual">
+            {{HERO_PICTURE}}
+            <div class="hero-coordinate" aria-hidden="true">
+              <span>OBJECT / SIN-034</span>
+              <span>CONFIG / CLOSED</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="intro-strip container" aria-label="Ключевые характеристики">
+          {{INTRO_ITEMS}}
+        </div>
+        <a class="continue-link" href="#dossier">Продолжить проверку <span aria-hidden="true">↓</span></a>
+      </section>
+
+      <section class="section dossier-section" id="dossier" aria-labelledby="dossier-title">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-index">01 / OPEN FILE</span>
+            <div>
+              <h2 id="dossier-title">Открытое досье</h2>
+              <p>Подтверждённые поля внутренней системы допуска. Биография отсутствует в публичной сборке.</p>
+            </div>
+          </div>
+
+          <div class="dossier-panel surface">
+            <figure class="dossier-portrait">
+              {{DOSSIER_PICTURE}}
+              <figcaption>
+                <span>IDENTITY / VERIFIED</span>
+                <strong>Лицо идентифицировано</strong>
+              </figcaption>
+            </figure>
+
+            <div class="dossier-data">
+              <div class="dossier-data-head">
+                <span class="eyebrow">OBJECT / SIN-034</span>
+                <span class="active-badge"><i aria-hidden="true"></i> ДЕЙСТВУЮЩИЙ СОСТАВ</span>
+              </div>
+              <dl class="dossier-list">
+                {{DOSSIER_FIELDS}}
+              </dl>
+              <div class="trait-row" aria-label="Черты характера">{{TRAIT_TAGS}}</div>
+            </div>
+          </div>
+
+          <div class="role-grid">
+            <div class="role-intro">
+              <span class="eyebrow">ROLE / COMMANDANT</span>
+              <h3>КОМЕНДАНТ / SIN</h3>
+              <p>{{ORGANIZATION_SUMMARY}}</p>
+            </div>
+            <ul class="role-branches">
+              {{ROLE_BRANCHES}}
+            </ul>
+            <blockquote>«{{QUOTE}}»</blockquote>
+          </div>
+        </div>
+      </section>
+
+      <section class="section appearance-section" id="appearance" aria-labelledby="appearance-title">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-index">02 / APPEARANCE</span>
+            <div>
+              <h2 id="appearance-title">Две конфигурации</h2>
+              <p>Открытое лицо и закрытый боевой облик. Исходные кадры не ретушируются и не смешиваются.</p>
+            </div>
+          </div>
+
+          <div class="appearance-visual surface">
+            <div class="config-tabs" role="tablist" aria-label="Выбор конфигурации">
+              {{APPEARANCE_SWITCH_BUTTONS}}
+            </div>
+            <div class="appearance-image-frame">
+              {{APPEARANCE_SWITCH_IMAGE}}
+              <div class="image-reticle" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            </div>
+            <p class="appearance-caption" id="appearance-caption">{{APPEARANCE_SWITCH_CAPTION}}</p>
+          </div>
+
+          <div class="appearance-grid">
+            {{APPEARANCE_ITEMS}}
+          </div>
+        </div>
+      </section>
+
+      <section class="section equipment-section" id="equipment" aria-labelledby="equipment-title">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-index">03 / INVENTORY</span>
+            <div>
+              <h2 id="equipment-title">Экипировка</h2>
+              <p>Защита, переноска, вооружение и личные предметы. Только художественное описание — не руководство по обращению с оружием.</p>
+            </div>
+          </div>
+
+          <div class="equipment-toolbar">
+            <div class="filter-group" role="group" aria-label="Фильтр экипировки">
+              {{EQUIPMENT_FILTERS}}
+            </div>
+            <p class="filter-status" id="filter-status" role="status" aria-live="polite">Показаны все категории</p>
+          </div>
+
+          <div class="equipment-grid">
+            {{EQUIPMENT_CARDS}}
+          </div>
+          <p class="inventory-warning"><span aria-hidden="true">!</span> Художественное описание. Не является руководством по обращению с оружием.</p>
+        </div>
+      </section>
+
+      <section class="section gallery-section" id="gallery" aria-labelledby="gallery-title">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-index">04 / VISUAL RECORD</span>
+            <div>
+              <h2 id="gallery-title">Исходные материалы</h2>
+              <p>Два канонических изображения в полном кадре, без деформации, фильтров и автоматической смены.</p>
+            </div>
+          </div>
+
+          <div class="gallery-grid">
+            {{GALLERY_ITEMS}}
+          </div>
+        </div>
+      </section>
+
+      <section class="section timeline-section" id="timeline" aria-labelledby="timeline-title">
+        <div class="container timeline-layout">
+          <div class="section-heading section-heading--stacked">
+            <span class="section-index">05 / OPEN TIMELINE</span>
+            <div>
+              <h2 id="timeline-title">Хронология</h2>
+              <p>Только подтверждённые или намеренно неопределённые этапы. Даты и операции не публикуются.</p>
+            </div>
+          </div>
+          <ol class="timeline-list">
+            {{TIMELINE_ITEMS}}
+          </ol>
+          <p class="timeline-closure">Подробная биография находится в защищённом архиве.</p>
+        </div>
+      </section>
+
+      <section class="section classified-section" id="classified" aria-labelledby="classified-section-title">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-index">06 / CLASSIFIED</span>
+            <div>
+              <h2 id="classified-section-title">Защищённый архив</h2>
+              <p>Код доступа проверяется локально в браузере и не отправляется во внешние службы.</p>
+            </div>
+          </div>
+
+          <div class="classified-panel surface" id="classified-panel" data-state="locked" data-success-copy="{{SUCCESS_COPY}}" data-success-note="{{SUCCESS_NOTE}}">
+            <div class="classified-lock" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="10" y="27" width="44" height="30" rx="2"></rect>
+                <path d="M20 27V17a12 12 0 0 1 24 0v10M32 39v8"></path>
+              </svg>
+            </div>
+            <div class="classified-copy">
+              <span class="eyebrow">SECURITY LAYER / ACTIVE</span>
+              <h3>{{CLASSIFIED_TITLE}}</h3>
+              <p>{{CLASSIFIED_COPY}}</p>
+              <dl class="classified-meta">
+                <div><dt>Объект</dt><dd>{{OBJECT_ID}}</dd></div>
+                <div><dt>Класс документа</dt><dd>{{DOCUMENT_CLASS}}</dd></div>
+                <div><dt>Статус</dt><dd id="classified-status-label">LOCKED</dd></div>
+              </dl>
+            </div>
+            <div class="classified-action">
+              <button class="button button-primary" id="open-password-dialog" type="button">Ввести пароль</button>
+              <button class="button button-secondary" id="close-session" type="button" hidden>Закрыть сеанс</button>
+              <p class="classified-message" id="classified-message" role="status" aria-live="polite">Сеанс не сохраняется. После обновления страницы доступ снова закрыт.</p>
+              <noscript><p>Для проверки допуска требуется JavaScript. Доступ не предоставлен.</p></noscript>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <strong>{{ORGANIZATION_NAME}}</strong>
+          <p>Вымышленный персонаж и организация. Проект не представляет реального человека, работодателя или учреждение.</p>
+        </div>
+        <div class="footer-meta">
+          <span>{{BUILD}}</span>
+          <span>ARCHIVE YEAR / {{YEAR}}</span>
+        </div>
+        <a class="back-to-top" href="#top">Вернуться наверх <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+
+    <dialog class="modal password-dialog" id="password-dialog" aria-labelledby="password-dialog-title">
+      <form class="password-form" id="password-form" method="dialog" novalidate>
+        <div class="modal-head">
+          <div>
+            <span class="eyebrow">SFORCE / ACCESS CONTROL</span>
+            <h2 id="password-dialog-title">ПРОВЕРКА ДОПУСКА</h2>
+          </div>
+          <button class="icon-button dialog-close" type="button" aria-label="Закрыть окно">×</button>
+        </div>
+        <p class="dialog-copy">Введите код доступа. Значение проверяется локально и не сохраняется в браузере.</p>
+        <div class="form-field">
+          <label for="password-input">Пароль</label>
+          <div class="password-control">
+            <input id="password-input" name="password" type="password" autocomplete="current-password" aria-describedby="password-help" aria-errormessage="password-error" required>
+            <button class="show-password" id="show-password" type="button" aria-label="Показать пароль" aria-pressed="false">ПОКАЗАТЬ</button>
+          </div>
+          <p class="field-help" id="password-help">Регистр учитывается. Вставка и менеджеры паролей разрешены.</p>
+          <p class="field-error" id="password-error" role="status" aria-live="polite"></p>
+        </div>
+        <div class="dialog-actions">
+          <button class="button button-primary" id="submit-password" type="submit">Подтвердить</button>
+          <button class="button button-secondary dialog-cancel" type="button">Отмена</button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog class="modal lightbox" id="lightbox" aria-labelledby="lightbox-title">
+      <div class="lightbox-shell">
+        <div class="modal-head lightbox-head">
+          <div>
+            <span class="eyebrow" id="lightbox-counter">1 из 2</span>
+            <h2 id="lightbox-title">Исходный материал</h2>
+          </div>
+          <button class="icon-button lightbox-close" type="button" aria-label="Закрыть изображение">×</button>
+        </div>
+        <figure>
+          <img id="lightbox-image" src="./assets/images/sin-face-original.png" width="1672" height="941" alt="">
+          <figcaption id="lightbox-caption"></figcaption>
+        </figure>
+        <div class="lightbox-actions">
+          <button class="button button-secondary lightbox-prev" type="button" aria-label="Предыдущее изображение">← Предыдущее</button>
+          <button class="button button-secondary lightbox-next" type="button" aria-label="Следующее изображение">Следующее →</button>
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>

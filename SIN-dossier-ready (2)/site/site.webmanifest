@@ -1,0 +1,17 @@
+{
+  "name": "SIN — Personnel Dossier",
+  "short_name": "SIN",
+  "description": "Интерактивное досье вымышленного коменданта Sin.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0B0B0D",
+  "theme_color": "#0B0B0D",
+  "icons": [
+    {
+      "src": "./assets/icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
+

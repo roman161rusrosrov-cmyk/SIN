@@ -1,0 +1,16 @@
+{
+  "name": "sin-personnel-dossier",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone static personnel dossier for the fictional Sforce Industries character Sin.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "npm run build && node --test tests/*.test.mjs && npm run scan",
+    "scan": "node scripts/scan-public.mjs",
+    "verify-password": "node scripts/verify-password.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
